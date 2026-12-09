@@ -15,7 +15,7 @@ gem "foreman"
 # - CVE-2026-125111 / -125108 / -125109 / -125110 (rack, fixed in 3.2.8)
 # Pinning them explicitly prevents a future `bundle update` from silently
 # regressing them back into the vulnerable range.
-gem "rack", "~> 3.2.8"
+gem "rack", "~> 3.2.9"
 gem "activesupport", "~> 8.1.4.1"
 
 group :development do
